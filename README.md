@@ -2,7 +2,7 @@
 
 Servidor local de síntesis y clonación de voz basado en **Qwen3-TTS** (Apache 2.0), diseñado con **Arquitectura Hexagonal (Ports & Adapters)**.
 
-Nació como el servidor de voz de **Mocca**, un asistente de chat con avatar, y funciona con cualquier cliente que hable la API de audio de OpenAI.
+Nació como el servidor de voz de **[Mocca](https://moccalab.cl/)**, un asistente de chat con avatar, y funciona con cualquier cliente que hable la API de audio de OpenAI.
 
 ![Estudio de voz: guía de tres pasos, parámetros de la voz y prueba rápida](docs/estudio.jpg)
 
@@ -61,7 +61,7 @@ Una vez iniciado:
 1. Abre **`http://localhost:8880/ui`**.
 2. En la pestaña **Voces**, sube un archivo o graba de **5 a 12 segundos** limpios, añade su transcripción y un identificador, y pulsa **Registrar voz**.
 3. En **Estudio**, selecciona la voz (los ajustes se sincronizan automáticamente con `/v1/audio/speech`) y pulsa **Sintetizar prueba**.
-4. En **Mocca** (**Ajustes -> Personaje -> Voz de Mocca -> Servidor local**):
+4. En **Mocca** (**Ajustes -> Voz -> Servidor local**):
    - **Dirección del servidor:** `http://localhost:8880/v1`
    - **Modelo:** `qwen3-tts`
    - **Voz:** el identificador registrado
