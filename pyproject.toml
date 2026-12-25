@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mocca-voice-server"
+version = "0.1.0"
+description = "Servidor TTS local con clonación de voz (Qwen3-TTS), API compatible con OpenAI (/v1/audio/speech) y estudio visual en Gradio."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "pydantic>=2.7.0",
+    "pydantic-settings>=2.3.0",
+    "numpy>=1.26.0",
+    "soundfile>=0.12.1",
+    "gradio>=5.0.0",
+]
+
+[project.optional-dependencies]
+qwen = [
+    "faster-qwen3-tts>=0.5.0",
+    "transformers>=5.15.1,<5.19.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "httpx>=0.27.0",
+    "ruff>=0.6.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

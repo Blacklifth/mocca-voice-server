@@ -1,0 +1,33 @@
+# =====================================================================
+# PRIVACIDAD DE BIOMETRÍA DE VOZ: jamás subir muestras reales a GitHub
+# =====================================================================
+voices/*
+!voices/.gitkeep
+
+# Configuración dinámica local del usuario (sliders guardados desde Gradio)
+data/*
+!data/.gitkeep
+
+# Variables de entorno locales
+.env
+.env.local
+
+# Entornos virtuales y caché de Python
+.venv/
+venv/
+venv-tts/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# Cachés locales de Hugging Face / PyTorch / Gradio si se redirigen aquí
+hf_cache/
+.gradio/
+*.wav
+*.mp3
+*.flac
+!voices.example/*.txt
