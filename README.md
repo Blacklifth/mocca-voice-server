@@ -4,6 +4,8 @@ Servidor local de síntesis y clonación de voz basado en **Qwen3-TTS** (Apache 
 
 Nació como el servidor de voz de **[Mocca](https://moccalab.cl/)**, un asistente de chat con avatar, y funciona con cualquier cliente que hable la API de audio de OpenAI.
 
+[![Portada de Mocca, el asistente de chat con avatar 3D](docs/mocca.jpg)](https://moccalab.cl/)
+
 ![Estudio de voz: guía de tres pasos, parámetros de la voz y prueba rápida](docs/estudio.jpg)
 
 Expone en un único proceso y puerto (`http://localhost:8880`):
